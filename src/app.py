@@ -24,7 +24,8 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
 )
-st.markdown("""
+st.markdown(
+    """
 <style>
     .stApp { background-color: #121619; color: #F1F5F9; }
     section[data-testid="stSidebar"] { background-color: #161C20; border-right: 1px solid #263138; }
@@ -47,8 +48,13 @@ st.markdown("""
     .ayush-banner h4 { margin: 0 0 4px 0; color: #2DD4BF; font-size: 0.95rem; letter-spacing: 0.03em; text-transform: uppercase; }
     .ayush-banner p { margin: 0; color: #CBD5E1; font-size: 0.88rem; }
 </style>
-""", unsafe_allow_html=True)
-st.markdown('<div class="ayush-banner"><h4>JourneyGraph · Temporal Behavior GraphRAG</h4><p>Customized by Ayush Rathi · Path-Aware Graph Retrieval + Naive RAG Benchmark + FastAPI</p></div>', unsafe_allow_html=True)
+""",
+    unsafe_allow_html=True,
+)
+st.markdown(
+    '<div class="ayush-banner"><h4>JourneyGraph · Temporal Behavior GraphRAG</h4><p>Customized by Ayush Rathi · Path-Aware Graph Retrieval + Naive RAG Benchmark + FastAPI</p></div>',
+    unsafe_allow_html=True,
+)
 
 
 # ============================================================================
